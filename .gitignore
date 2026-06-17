@@ -1,0 +1,9 @@
+backend/venv/
+backend/uvicorn.log
+__pycache__/
+*.pyc
+.env
+ecommerce.db
+node_modules/
+frontend/dist/
+frontend/.next/

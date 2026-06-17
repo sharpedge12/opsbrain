@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.env
+backend.log
+uvicorn.log
+out.csv
+export_*.csv
+# Data dir is managed as a Docker volume — never bake it into the image
+ecommerce.db
+chroma_db/
+data/
