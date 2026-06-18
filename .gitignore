@@ -1,5 +1,9 @@
 backend/venv/
 backend/uvicorn.log
+backend/backend.log
+backend/chroma_db/
+*.csv
+*.tsbuildinfo
 __pycache__/
 *.pyc
 .env
